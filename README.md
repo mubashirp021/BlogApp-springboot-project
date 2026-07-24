@@ -15,5 +15,5 @@ A complete blog platform built using **Java Spring Boot**, following the **MVC a
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/<your-username>/spring-boot-blog-application.git
+git clone https://github.com/mubashirp021/BlogApp-springboot-project.git
 cd spring-boot-blog-application
